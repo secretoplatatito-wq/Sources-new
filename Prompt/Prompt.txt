@@ -1,0 +1,373 @@
+BTV HOMESCREEN STUDIO — MAJOR FEATURE UPDATE
+
+You are continuing development of my existing project:
+
+PROJECT: Better Than Vanilla (BTV)
+
+WEBSITE:
+https://secretoplatatito-wq.github.io/Better-Then-Vanilla---BTV-a-Minecraft-ray-tracing-graphic-mod-/#studio
+
+GITHUB SOURCE:
+https://github.com/secretoplatatito-wq/Better-Then-Vanilla---BTV-a-Minecraft-ray-tracing-graphic-mod-
+
+I want you to upgrade the existing BTV website by adding a complete feature called:
+
+BTV HOMESCREEN STUDIO
+
+This is a Minecraft Bedrock Edition custom main-menu background customization system.
+
+IMPORTANT:
+Do not rebuild the entire website from scratch.
+Do not delete existing features.
+Do not break the existing video converter or resource pack generator.
+Inspect the current source code and understand the existing implementation before making changes.
+
+Keep the existing design language and integrate this feature naturally into BTV Studio.
+
+TARGET DEVICE:
+
+- Android phones.
+- Latest stable Minecraft Bedrock.
+- Mobile browser compatibility.
+- Global Resource Pack installation.
+
+1. HOMESCREEN SETTINGS
+
+Create a beautiful, modern, highly visual BTV HomeScreen Settings interface.
+
+The interface should feel like a professional game customization application.
+
+Include:
+
+- Background Library.
+- Import Background.
+- Import Video.
+- Live Preview.
+- Background Settings.
+- Animation Settings.
+- Export Resource Pack.
+- Import Configuration.
+- Export Configuration.
+
+Use beautiful cards, large previews, animated transitions, clear icons and responsive layouts.
+
+2. BACKGROUND LIBRARY
+
+Allow players to choose from available backgrounds.
+
+Each background should have:
+
+- Preview thumbnail.
+- Background name.
+- Description.
+- Resolution.
+- Image or video indicator.
+- Animation indicator.
+- Select button.
+- Preview button.
+
+Include categories:
+
+- Galactic.
+- Fantasy.
+- Pixel Art.
+- Sci-Fi.
+- Nature.
+- Custom Imports.
+
+The library should support both built-in backgrounds and user-imported backgrounds.
+
+3. IMPORT FILE SYSTEM
+
+THIS IS ONE OF THE MOST IMPORTANT FEATURES.
+
+Create a real file import system.
+
+Add an Import File button.
+
+When clicked, open the Android browser's file picker.
+
+Supported formats should include:
+
+Images:
+
+- PNG
+- JPG
+- JPEG
+- WebP
+
+Videos:
+
+- MP4
+- WebM
+- Other formats only when browser decoding supports them.
+
+Allow users to select files from their device.
+
+After selecting a file:
+
+1. Read the file.
+2. Validate its format.
+3. Display its filename.
+4. Show its resolution and file size.
+5. Generate a preview.
+6. Allow the player to configure it.
+7. Add it to the custom background library.
+
+Do not create a fake import button.
+
+It must actually open the file picker and process the selected file.
+
+Process user files locally in the browser whenever possible.
+
+Do not upload private user files to an external server without explicit consent.
+
+4. LIVE WALLPAPER PREVIEW
+
+Create an advanced background preview system.
+
+Players should see what their selected background will look like before exporting.
+
+The preview must resemble the actual Minecraft Bedrock main menu.
+
+Include:
+
+- Minecraft-style logo.
+- Example navigation buttons.
+- Example UI elements.
+- Custom background.
+- Proper aspect ratio.
+- Scaling simulation.
+- Animated background playback when supported.
+
+Allow the player to switch between:
+
+- Full-screen preview.
+- Menu preview.
+- Mobile preview.
+- Landscape preview.
+
+The preview must update immediately when the player selects another background.
+
+IMPORTANT:
+The preview should simulate the actual resource pack as closely as possible, not simply display a video by itself.
+
+Clearly indicate when an effect is only simulated and cannot be reproduced by the Minecraft resource pack.
+
+5. VIDEO-TO-FLIPBOOK CONVERTER
+
+Integrate and preserve my existing video converter.
+
+Do not replace it with an unrelated implementation.
+
+Allow players to import video files and convert them into Minecraft-compatible animated textures where technically supported.
+
+Provide configurable settings:
+
+- Frames per second.
+- Output resolution.
+- Maximum frame count.
+- Video duration.
+- Compression quality.
+- Frame sampling.
+- Output file size estimate.
+
+Add quality presets:
+
+- Performance.
+- Balanced.
+- High Quality.
+- Custom.
+
+Before conversion, show an estimated output size.
+
+During conversion, show:
+
+- Progress bar.
+- Current frame.
+- Total frames.
+- Conversion status.
+- Cancel button.
+
+Optimize for Android memory limitations.
+
+Avoid loading every high-resolution frame into memory simultaneously.
+
+Use chunked processing where practical.
+
+IMPORTANT:
+Investigate the existing animation implementation and verify which texture assets can actually be animated by the target Bedrock version.
+
+Do not assume that every UI background supports flipbook animation.
+
+If a video cannot be implemented as an animated main-menu background through Global Resources, explain the limitation and offer the closest supported implementation.
+
+6. CUSTOM UI BUTTONS AND BACKGROUNDS
+
+Allow players to customize the visual appearance of supported main-menu UI elements.
+
+Include:
+
+- Custom background.
+- Custom button textures.
+- Custom button colors.
+- Custom button borders.
+- Custom icons.
+- Custom logo artwork.
+- Optional visual effects.
+
+Use the three reference images I provided earlier as inspiration.
+
+The art direction should combine:
+
+- Futuristic galaxy environments.
+- Minecraft pixel-art landscapes.
+- Fantasy illustrations.
+
+Create a unified visual theme.
+
+Preserve actual Minecraft navigation functionality.
+
+Do not create decorative buttons that pretend to be functional.
+
+7. IMPORT AND EXPORT SYSTEM
+
+Create two separate systems.
+
+A. IMPORT
+
+Allow players to import:
+
+- PNG images.
+- JPG images.
+- WebP images.
+- Supported video files.
+- Previously exported BTV background configurations.
+- Compatible BTV background packages.
+
+Validate all imported files.
+
+Handle invalid files with clear error messages.
+
+B. EXPORT
+
+Allow players to export:
+
+- Individual backgrounds.
+- Converted animation assets.
+- Background configurations.
+- Complete Minecraft Bedrock resource packs.
+
+The complete resource pack must be packaged as a valid .mcpack.
+
+Include the required manifest, textures, animation data and other supported files.
+
+Provide a clear download button.
+
+Do not claim a pack is compatible until it has passed validation.
+
+8. CONFIGURATION IMPORT AND EXPORT
+
+Create a BTV configuration format.
+
+Players should be able to export their customized settings and import them later.
+
+Save information such as:
+
+- Selected background.
+- Background name.
+- Resolution.
+- Animation settings.
+- Frame rate.
+- Quality preset.
+- UI customization settings.
+- Other supported options.
+
+Use a versioned JSON configuration format.
+
+Validate configurations before importing them.
+
+Do not overwrite existing user settings without confirmation.
+
+9. ANDROID OPTIMIZATION
+
+This project is primarily for Android.
+
+Requirements:
+
+- Responsive touch interface.
+- Large touch targets.
+- Efficient image processing.
+- Memory management.
+- File-size warnings.
+- Conversion cancellation.
+- Mobile browser compatibility.
+- Clear download and Minecraft import instructions.
+
+Use browser-supported file selection rather than relying on desktop-only file APIs.
+
+If a browser feature is unavailable, provide an appropriate fallback.
+
+10. COMPATIBILITY AND TECHNICAL HONESTY
+
+Investigate the actual Minecraft Bedrock UI architecture.
+
+Determine what is supported by Global Resources.
+
+Separate these capabilities:
+
+1. Website-only functionality.
+2. Resource-pack functionality.
+3. Minecraft engine limitations.
+4. Android operating-system limitations.
+
+Do not claim a feature works inside Minecraft simply because it works in the website preview.
+
+Do not invent unsupported JSON UI identifiers.
+
+Do not assume that exposing Minecraft's existing Export World button means arbitrary file importing is possible through the same mechanism.
+
+Use the Import/Export Button Unhider MCPACK I supplied as a reference for studying existing JSON UI controls.
+
+It is a reference implementation, not code to blindly copy.
+
+11. TESTING
+
+Test:
+
+- Image import.
+- Video import.
+- Conversion.
+- Preview playback.
+- Configuration export.
+- Configuration import.
+- Resource pack generation.
+- ZIP integrity.
+- Manifest validity.
+- Texture references.
+- Android responsiveness.
+
+Preserve all existing BTV functionality.
+
+12. FINAL RESULT
+
+I want an actual working BTV HomeScreen Studio implementation.
+
+Do not just create a visual mockup.
+
+Implement the functionality, connect the controls, test the workflows and explain any limitations.
+
+The final experience should let an Android user:
+
+1. Open BTV Studio.
+2. Enter HomeScreen Settings.
+3. Browse backgrounds.
+4. Import their own image or video.
+5. Preview the background.
+6. Convert video into compatible animation assets.
+7. Customize supported UI elements.
+8. Export a complete .mcpack.
+9. Import the pack into Minecraft Bedrock.
+10. Activate it under Global Resources.
+
+Make BTV HomeScreen Studio feel like a premium Minecraft customization application.
